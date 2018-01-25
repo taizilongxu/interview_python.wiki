@@ -19,7 +19,9 @@ if __name__ == '__main__':
                 oprands = [int(num) for num in oprands]
                 func(res, *oprands)
 ```
-
+***
+* string.split() vs string.split(' ')
+When there are multiple spaces, the latter result can contain empty strings.
 ***
 Other resources:
 * https://www.gitbook.com/book/taizilongxu/stackoverflow-about-python/details
