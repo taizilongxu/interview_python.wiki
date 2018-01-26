@@ -23,5 +23,8 @@ if __name__ == '__main__':
 * string.split() vs string.split(' ')
 When there are multiple spaces, the latter result can contain empty strings.
 ***
+* reduce() function explained
+https://stackoverflow.com/questions/13603361/python-reduce-explanation
+***
 Other resources:
 * https://www.gitbook.com/book/taizilongxu/stackoverflow-about-python/details
