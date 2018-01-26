@@ -26,5 +26,7 @@ When there are multiple spaces, the latter result can contain empty strings.
 * reduce() function explained
 https://stackoverflow.com/questions/13603361/python-reduce-explanation
 ***
+* Cast tuple as namedtuple https://stackoverflow.com/questions/25000159/how-to-cast-tuple-into-namedtuple
+***
 Other resources:
 * https://www.gitbook.com/book/taizilongxu/stackoverflow-about-python/details
